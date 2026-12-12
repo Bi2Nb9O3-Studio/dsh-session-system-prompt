@@ -1,0 +1,6 @@
+# Conversation system prompt: one Host plugin owns /systemprompt, the
+# per-conversation projection, and the scoped prompt section it applies.
+- insert:
+    - id: session-system-prompt
+      name: '@local/dsh-session-system-prompt'
+      config: {}

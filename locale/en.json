@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation system prompt",
+    "description": "Append to or replace the system prompt of one conversation from the System prompt button at the left of its composer tool row. The choice affects only that conversation, takes effect from its next request, and stays in that conversation's log. Append keeps the prompt DSH builds; Replace discards the built-in tool and environment guidance."
+  }
+}

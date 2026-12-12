@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-session-system-prompt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Per-conversation system prompt override for DeepSeek Harness",
+  "license": "CC0-1.0",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "system-prompt"
+  ],
+  "scripts": {
+    "test": "node test/host.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}
