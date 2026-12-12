@@ -5,6 +5,10 @@
   "type": "module",
   "description": "Per-conversation system prompt override for DeepSeek Harness",
   "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bi2Nb9O3-Studio/dsh-session-system-prompt.git"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",

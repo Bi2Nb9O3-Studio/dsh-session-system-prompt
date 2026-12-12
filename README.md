@@ -61,6 +61,10 @@ node test/host.test.mjs
 - 改 `index.js` 后需要重启 DSH 才会加载新的 Host 模块。
 - 无运行时依赖：不 import 任何 DSH 包，只用 `ctx` 上注入的服务。
 
+## 生成说明
+
+本仓库的代码由 **DeepSeek V4.1 Flash** 生成，在 DeepSeek Harness 中完成实现、测试与调试。
+
 ## 许可
 
 [CC0 1.0 Universal](LICENSE) —— 公共领域贡献，可自由使用、修改、再分发。
